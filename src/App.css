@@ -1,0 +1,6 @@
+/* Intentionally empty — all site styles live in index.css.
+   This file previously contained leftover create-vite template CSS
+   (.hero .base/.framework/.vite logo spinners, #next-steps, .ticks, etc.)
+   that referenced classes nothing in this app ever used, while the
+   actual page (nav, hero, sections, cards, forms, footer) had no CSS
+   at all. That's what was rendering as unstyled/overlapping content. */
